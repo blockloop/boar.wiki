@@ -35,3 +35,4 @@ func (f *myFactory) CreateUserHandler(c boar.Context) (boar.Handler, error) {
 }
 ```
 
+Next: [Router](https://github.com/blockloop/boar/wiki/Router/)
