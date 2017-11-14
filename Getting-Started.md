@@ -21,4 +21,4 @@ Boar is a structured HTTP micro framework. While the following structure is reco
 
 `handlers/` - this is where you will keep your HTTP handlers. Each handler should have it's own file. For Boar, each handler will be it's own _private_ struct. 
 
-`handlers/factory.go` - Boar uses a [factory pattern](https://en.wikipedia.org/wiki/Factory_(object-oriented_programming)) for creating handlers. Each HTTP request uses an new instance of your handler for isolation purposes. Your factory will expose a function for each handler.
+`handlers/factory.go` - Boar uses a [factory pattern](https://github.com/blockloop/boar/wiki/Factory) for creating handlers. Each HTTP request uses an new instance of your handler for isolation purposes. Your factory will expose a function for each handler.
