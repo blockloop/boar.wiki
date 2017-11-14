@@ -7,7 +7,8 @@ Don't believe me? Checkout the benchmark test files I've added to this repositor
 Here is the output of the benchmarks I ran in [router_bench_test.go](router_bench_test.go):
 
 ```
-→ go test -bench=. -benchtime=10s ./                                                                                                                                                                                                                                                                                                                                  goos: darwin
+→ go test -bench=. -benchtime=10s ./
+goos: darwin
 goarch: amd64
 pkg: github.com/blockloop/boar
 BenchmarkBoarHandlerWithBody-8                           3000000              5307 ns/op
