@@ -68,7 +68,7 @@ Content-Length: 129
 
 ## Validation
 
-Lets say you want to limit the values for your field. Boar comes with [govalidator](https://github.com/asaskevich/govalidator/tree/v7). Body, Query, and URLParams are all run through govalidator when they are present. Any validation issues are also sent back to the client with 400 status code
+Lets say you want to limit the values for your field. Boar comes with [govalidator](https://github.com/asaskevich/govalidator/tree/v7). Body, Query, and URLParams are all run through govalidator when they are present. Validation errors prevent the actual handler from being executed. 
 
 
 ```go
