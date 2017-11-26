@@ -4,7 +4,7 @@ Actually, reflection is not inherently bad. Overuse of reflection when unnecessa
 
 Don't believe me? Checkout the benchmark test files I've added to this repository. I tested boar's http handler vs golang net/http handler. Obviously, boar will be slower, because it is doing some extra work, but the difference is - again - negligible. 
 
-Here is the output of the benchmarks I ran in [router_bench_test.go](router_bench_test.go):
+Here is the output of the benchmarks I ran in [router_bench_test.go](https://github.com/blockloop/boar/blob/master/router_bench_test.go):
 
 ```
 → go test -bench=. -benchtime=10s ./
